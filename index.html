@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deshi Deals | Home </title>
+    <!-- link favicon  -->
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <!-- link style css -->
+    <link rel="stylesheet" href="styles/style.css">
+    <!-- link tailwind -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <header class="shadow py-2">
+        <div class="flex justify-center items-center gap-1 ">
+            <img src="./assets/logo.png" alt="" class="w-12">
+            <div>
+                <h2 class="text-pink-500 text-[18px]">Deshi <span class=" font-bold">Deals</span></h2>
+                <p class="text-[#797075] text-sm">Cheap Price , Best Quality</p>
+            </div>
+        </div>
+
+    </header>
+
+    <main class="bg-gray-100 mt-1">
+        <section class="banner bg-gradient-to-t from-[#F6DDEA] to-[#FFFFFF]">
+            <div class="text-center ">
+                <h2 class="mt-20 font-bold text-4xl">Purchase TK 200 or above & get <br> <span class="text-pink-500">
+                        20% off</span></h2>
+                <div class=" flex justify-center items-center gap-9 ">
+                    <p class="text-sm mt-8">Use Promo Code</p>
+                    <button class="btn btn-secondary mt-8">SELL200</button>
+                </div>
+            </div>
+            <img src="./assets/hero-bg.png" alt="" class="mx-auto ">
+
+        </section>
+
+        <section id="product-container " class="w-11/12 mx-auto mt-10 grid grid-cols-12 gap-8 ">
+            <aside class="col-span-9 ">
+                <section id="product-box" class=" mt-10">
+                    <div>
+                        <h2 class="text-3xl font-semibold">Kitchenware</h2>
+                        <div class="mt-2 flex flex-col md:flex-row gap-6 ">
+                            <!-- card 1 -->
+                            <div class="card bg-base-100 w-96 shadow-sm p-3">
+                                <figure class="bg-[#1111110d]">
+                                    <img src="./assets/kitchen-1.png" alt="kitchen" />
+                                </figure>
+                                <div class="mt-6 text-center">
+                                    <p>⭐⭐⭐⭐</p>
+
+                                    <h2 id="card-title-1" class="text-2xl  font-semibold mt-2">K. Accessories</h2>
+                                    <p class="text-gray-500 mt-2">
+                                        <span id="card-price-1">150.30</span> TK
+                                    </p>
+                                   
+                                </div>
+                                 <div class="mt-2 ">
+                                        <button id="card-btn-1" class="card-btn btn btn-primary btn-block"> Add to Cart </button>
+                                    </div>
+                            </div>
+                            <!-- card 2 -->
+                            <div class="card bg-base-100 w-96 shadow-sm p-3">
+                                <figure class="bg-[#1111110d]">
+                                    <img src="./assets/kitchen-2.png" alt="kitchen" />
+                                </figure>
+                                <div class="mt-6 text-center">
+                                    <p>⭐⭐⭐⭐</p>
+
+                                    <h2 id="card-title-2" class="text-2xl  font-semibold mt-2">K. Accessories</h2>
+                                    <p  class="text-gray-500 mt-2 ">
+                                        <span id="card-price-2">150.40</span> TK
+                                    </p>
+                                    
+                                </div>
+                                <div class=" ">
+                                        <button id="card-btn-2" class="card-btn  btn btn-primary btn-block"> Add to Cart </button>
+                                    </div>
+                            </div>
+                            <!-- card 3 -->
+                            <div class="card bg-base-100 w-96 shadow-sm p-3">
+                                <figure class="bg-[#1111110d]">
+                                    <img src="./assets/kitchen-3.png" alt="kitchen" />
+                                </figure>
+                                <div class="mt-6 text-center">
+                                    <p>⭐⭐⭐⭐</p>
+
+                                    <h2 class="text-2xl  font-semibold mt-2">Home Cooker</h2>
+                                    <p class="text-gray-500 mt-2">
+                                        <span>150.40</span> TK
+                                    </p>
+                                
+                                </div>
+                                    <div class="mt-2 ">
+                                        <button class="card-btn btn btn-primary btn-block"> Add to Cart </button>
+                                    </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+              
+            </aside>
+            <section id="product-card" class="mt-10  col-span-3">
+                <div class="bg-white p-5 rounded-[10px]">
+                    <h2>Have coupon?</h2>
+                    <div class="join">
+                        <input class="input join-item" placeholder="Email" />
+                        <button class="btn join-item rounded-r-xl bg-pink-400 ">Apply</button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 mt-10 rounded-[10px] ">
+                    <h2 class="text-2xl font-bold">card</h2>
+                    <div class="space-y-2" id="cart-container">
+                       
+                    </div>
+                    <div class="">
+                        <h2>Total Price: <span id="total-price">0</span> Tk</h2>
+                        <h2> Total Quantity: <span id="total-quantity">0</span> Items</h2>
+                        <button class="btn btn-primary btn-block ">Make Purchase </button>
+                    </div>
+
+                </div>
+            </section>
+        </section>
+
+
+
+    </main>
+
+    <script src="script/card-price.js"></script>
+
+</body>
+
+</html>
